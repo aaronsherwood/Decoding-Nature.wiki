@@ -14,4 +14,4 @@ Choose one or create your own.
 * Research a force not covered in class and implement it as a vector.
 * Use the concept of forces to visualize some input (could be data, literal example would be get windspeed online and translate to a wind force in p5, but feel free to think more abstractly)
 * Build a sketch that has both "Movers" and "Attractors".  What if you make the Attractors invisible?  Can you create a pattern / design from the trails of objects moving around attractors?  See the [Metropop Denim project by Clayton Cubitt and Tom Carden](http://p5.org/exhibition/works/metropop/) for an example.
-* Model the [terminal velocity of a cat](www.radiolab.org/story/94843-taking-plunge/).
+* Model the [terminal velocity of a cat](http://www.radiolab.org/story/94843-taking-plunge/).
