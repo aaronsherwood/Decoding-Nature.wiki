@@ -1,6 +1,3 @@
-## Preview
-   * Videos + Book Chapters, Examples for Week 6: Physics Libraries
-
 ### Autonomous Agents!
 * Add some element of "steering" to a previous sketch that models forces.
 * Create a world where creatures pursue good things (e.g. Prey) and run away from bad things (e.g. Predators)
