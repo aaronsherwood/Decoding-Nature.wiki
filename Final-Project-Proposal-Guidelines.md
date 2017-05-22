@@ -1,4 +1,4 @@
-# Final Project Presentation Guidelines
+# Final Project Proposal Guidelines
 
 Your final project is a 2-week assignment to be completed in two stages (proposal and implementation). 
 
