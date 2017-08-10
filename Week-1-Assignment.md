@@ -22,3 +22,5 @@
    * Create a constantly morphing creature shape using createShape() or curve() or bezier(). Play with how you change the number of vertices, anchor points. Make use of vector math to change the length and angle of the segments of the shape.
 
 3. There are also more exercises in [The Nature of Code Introduction](http://natureofcode.com/book/introduction/).
+
+## Post you work
